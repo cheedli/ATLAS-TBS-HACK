@@ -25,3 +25,5 @@ mobile/.flutter-plugins-dependencies
 
 # Firebase
 firebase-debug.log
+mobile/android/app/google-services.json
+mobile/ios/Runner/GoogleService-Info.plist
