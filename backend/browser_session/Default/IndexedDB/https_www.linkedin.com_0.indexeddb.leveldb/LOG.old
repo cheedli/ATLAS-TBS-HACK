@@ -1,0 +1,15 @@
+2026/03/01-08:15:41.294 208e5 Reusing MANIFEST /Users/octa/Downloads/TBS/backend/browser_session/Default/IndexedDB/https_www.linkedin.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/01-08:15:41.294 208e5 Recovering log #3
+2026/03/01-08:15:41.294 208e5 Reusing old log /Users/octa/Downloads/TBS/backend/browser_session/Default/IndexedDB/https_www.linkedin.com_0.indexeddb.leveldb/000003.log 
+2026/03/01-08:20:42.340 208e5 Level-0 table #5: started
+2026/03/01-08:20:42.353 208e5 Level-0 table #5: 619260 bytes OK
+2026/03/01-08:20:42.356 208e5 Delete type=0 #3
+2026/03/01-08:24:26.005 208e5 Level-0 table #7: started
+2026/03/01-08:24:26.015 208e5 Level-0 table #7: 564106 bytes OK
+2026/03/01-08:24:26.017 208e5 Delete type=0 #4
+2026/03/01-08:24:36.379 208e5 Compacting 1@1 + 1@2 files
+2026/03/01-08:24:36.391 208e5 Generated table #8@1: 755 keys, 1121481 bytes
+2026/03/01-08:24:36.391 208e5 Compacted 1@1 + 1@2 files => 1121481 bytes
+2026/03/01-08:24:36.393 208e5 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/01-08:24:36.393 208e5 Delete type=2 #7
+2026/03/01-08:24:36.393 208e5 Delete type=2 #5
