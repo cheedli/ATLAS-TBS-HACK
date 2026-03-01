@@ -1,0 +1,172 @@
+{
+  "personal_info": {
+    "name": "Youcef Ouhab",
+    "headline": "AI Engineer | LLM, Diffusion Models & Computer Vision Enthusiast",
+    "location": "La Marsa, Tunis, Tunisia",
+    "email": null,
+    "linkedin": "https://www.linkedin.com/in/youcef-ouhab/",
+    "summary": "Final-year computer science student at ESPRIT driven to become a skilled software engineer. Specialized in Generative AI, predictive analytics, and multimodal systems. Passionate about creating sustainable, tech-driven solutions for real-world challenges."
+  },
+  "education": [
+    {
+      "institution": "Ecole Supérieure Privée d'Ingénierie et de Technologies - ESPRIT",
+      "degree": "Computer Engineering Degree",
+      "major": "Computer Science",
+      "start_date": "September 2021",
+      "end_date": "July 2026 (Expected)",
+      "skills": ["Shell Scripting", "PHP", "Software Architecture"]
+    }
+  ],
+  "skills": {
+    "hard_skills": {
+      "ai_ml_dl": [
+        "Large Language Models (LLM)",
+        "Diffusion Models",
+        "Computer Vision",
+        "Generative AI",
+        "Natural Language Processing (NLP)",
+        "Predictive Analytics",
+        "Stable Diffusion",
+        "Convolutional Neural Networks (CNN)",
+        "Agentic RAG",
+        "Reinforcement Learning",
+        "Transfer Learning",
+        "XAI (Explainable AI)"
+      ],
+      "frameworks_libraries": [
+        "PyTorch",
+        "TensorFlow",
+        "Spring Boot",
+        "Flask",
+        "React.js",
+        "Qt Framework",
+        "SDL 1.2",
+        "Bootstrap",
+        "jQuery"
+      ],
+      "languages": [
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "PHP",
+        "SQL"
+      ],
+      "tools_platforms": [
+        "Qdrant (Vector DB)",
+        "Neo4j (Graph DB)",
+        "Power BI",
+        "SSIS/SSMS",
+        "Jetson Nano",
+        "CrawlAI",
+        "Oracle SQL Developer"
+      ]
+    },
+    "soft_skills": [
+      "Mentoring and Leadership",
+      "Problem Solving",
+      "Public Speaking (Express FM Guest)",
+      "Teamwork and Collaboration",
+      "Organization Skills",
+      "Research Skills",
+      "Adaptability",
+      "Cross-disciplinary Collaboration"
+    ],
+    "interests": [
+      "Sustainable Technologies",
+      "InsurTech Innovation",
+      "LegalTech (AI for Justice)",
+      "EdTech (Academic Productivity)",
+      "Multimodal AI Systems",
+      "Competitive Programming / Hackathons"
+    ]
+  },
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "neolians",
+      "period": "June 2025 - August 2025",
+      "type": "Full-time",
+      "location": "Tunis, Tunisia (Hybrid)",
+      "description": "Focused on Spring Boot and AI integration."
+    },
+    {
+      "role": "Instructor",
+      "company": "Minds' Academy",
+      "period": "May 2024 - March 2025",
+      "type": "Part-time",
+      "description": "Teaching C programming and foundational CS concepts."
+    },
+    {
+      "role": "AI Developer",
+      "company": "APAIA Technology",
+      "period": "June 2024 - August 2024",
+      "type": "Internship",
+      "description": "Focused on Knowledge Engineering and Large Language Models (LLMs)."
+    },
+    {
+      "role": "AI Developer",
+      "company": "Tunisian Cloud",
+      "period": "July 2024 - August 2024",
+      "type": "Internship",
+      "description": "Worked on Web Scraping and Data Scraping pipelines."
+    }
+  ],
+  "honors_awards": [
+    {
+      "title": "1st Place - TUNIHACK 10.0",
+      "date": "2025",
+      "project": "NovaLearn",
+      "description": "AI-powered platform for adult education using RAG and AR."
+    },
+    {
+      "title": "1st Place - Hack4Justice",
+      "date": "2024",
+      "project": "Spartans Team",
+      "description": "AI solution for legal accessibility; selected for deployment by RNE."
+    },
+    {
+      "title": "2nd Place - SMU Hack 4.0",
+      "date": "2025",
+      "project": "NovaLearn",
+      "description": "Personalized AI planner using Deepseek R1 & Mistral 7B."
+    },
+    {
+      "title": "3rd Place - Vectors In Orbit Hackathon",
+      "date": "2024",
+      "project": "Credit Courtroom",
+      "description": "Explainable credit scoring using Qdrant and Neo4j."
+    },
+    {
+      "title": "Best Poster & Best AI in Communications",
+      "date": "2025",
+      "event": "MASSAI 2025",
+      "project": "SinistrIA"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SinistrIA",
+      "description": "AI-driven automation for insurance claims to combat fraud and streamline post-accident workflows.",
+      "technologies": ["Deep Learning", "Computer Vision"]
+    },
+    {
+      "name": "EduFlex / EduPilot",
+      "description": "AI academic assistant featuring smart scheduling, quiz generation, and auto-summarization.",
+      "technologies": ["AI Automation", "Productivity Tech"]
+    },
+    {
+      "name": "AgroSmart",
+      "description": "Computer vision and IoT system for soil data collection and predictive analytics.",
+      "technologies": ["Transfer Learning", "IoT", "Flask", "Flutter"]
+    }
+  ],
+  "certifications": [
+    "Samsung Innovation Campus: AI Course (Score: 95.5/100)",
+    "NVIDIA: Getting Started with AI on Jetson Nano",
+    "NVIDIA: Generative AI with Diffusion Models",
+    "NVIDIA: Building Transformer-Based NLP Applications",
+    "IBM: Machine Learning with Python"
+  ]
+}

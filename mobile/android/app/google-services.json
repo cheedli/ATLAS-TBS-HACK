@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82942554904",
+    "project_id": "massar-tn-2026",
+    "storage_bucket": "massar-tn-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82942554904:android:74d1e7f0bade05f7e7a46d",
+        "android_client_info": {
+          "package_name": "com.massar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ5EKQ6fEiaI-3cZocxiKLZOwUBhu8prE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
